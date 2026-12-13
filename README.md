@@ -31,13 +31,3 @@ income-expense-tracker/
 └── README.md
 ```
 
-## How to Run
-
-1. Clone this repository.
-2. Open the project folder in VS Code.
-3. Open `index.html` in your browser.
-4. Start adding your income and expenses.
-
-
-
-
