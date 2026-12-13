@@ -42,10 +42,4 @@ income-expense-tracker/
 
 AI tools were used during development for guidance, debugging, and understanding HTML, CSS and JavaScript concepts. The code was reviewed and tested during development.
 
-## Author
 
-Sharmila
-
-## License
-
-This project is created for educational purposes.
