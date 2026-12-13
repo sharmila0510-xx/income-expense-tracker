@@ -38,8 +38,6 @@ income-expense-tracker/
 3. Open `index.html` in your browser.
 4. Start adding your income and expenses.
 
-## AI Assistance
 
-AI tools were used during development for guidance, debugging, and understanding HTML, CSS and JavaScript concepts. The code was reviewed and tested during development.
 
 
